@@ -1,2 +1,12 @@
 This distribution includes skill text from aicodeking/deepseek-stack.
 See UPSTREAM.md for the source repository, pinned commit, and license.
+
+Copyright (C) 2026 yukitakasama
+
+本仓库中由 yukitakasama 享有著作权的适配器代码、构建脚本和文档采用 Yukitakasama 公共许可证 1.0（YKPL-1.0）。
+中文正式文本：https://github.com/yukitakasama/yukitakasama-public-license/blob/main/LICENSE
+英文参考译本：https://github.com/yukitakasama/yukitakasama-public-license/blob/main/LICENSE.en.md
+
+适用范围：本仓库中由 yukitakasama 享有著作权的适配器代码、构建脚本和文档，排除 skills/ 目录中的上游内容。
+第三方内容：skills/ 目录内容来自 aicodeking/deepseek-stack 的固定提交，按 MIT 许可；见 LICENSES/deepseek-stack-MIT.txt 和 UPSTREAM.md。YKPL 不适用于该等第三方内容。
+旧版本：此前由 yukitakasama 署名的代码按 MIT 发布，见 LICENSE-MIT。已发布旧版本继续适用其原许可；当前及后续版本按 YKPL 1.0 发布。

@@ -16,6 +16,8 @@
     "skills",
     "cordis.patch.yml",
     "LICENSE",
+    "LICENSE-MIT",
+    "LICENSES",
     "NOTICE",
     "README.md",
     "UPSTREAM.md"
@@ -34,5 +36,5 @@
     "@deepseek-ai/dsh-skill": ">=0.2.2-rc.1 <0.3.0-0",
     "@deepseek-ai/dsh-skill-filesystem": ">=0.2.2-rc.1 <0.3.0-0"
   },
-  "license": "MIT"
+  "license": "SEE LICENSE IN LICENSE"
 }

@@ -32,5 +32,13 @@ The host must provide the DSH 0.2.2 skill registry packages declared in
 
 ## Upstream and license
 
-See [UPSTREAM.md](UPSTREAM.md) for the exact source commit and synchronization
-notes. The upstream project is MIT licensed; this adapter is also MIT licensed.
+See [UPSTREAM.md](UPSTREAM.md) for the exact source commit, synchronization
+notes, and upstream license. The contents under `skills/` are MIT-licensed
+third-party content from aicodeking/deepseek-stack; see
+[LICENSES/deepseek-stack-MIT.txt](LICENSES/deepseek-stack-MIT.txt).
+
+The adapter code, build scripts, and documentation authored by yukitakasama are
+licensed under the [Yukitakasama Public License 1.0 (YKPL-1.0)](https://github.com/yukitakasama/yukitakasama-public-license/blob/main/LICENSE).
+The Chinese text controls. Earlier versions of the adapter were MIT-licensed;
+see [LICENSE-MIT](LICENSE-MIT). The YKPL does not apply to the upstream `skills/`
+content.
